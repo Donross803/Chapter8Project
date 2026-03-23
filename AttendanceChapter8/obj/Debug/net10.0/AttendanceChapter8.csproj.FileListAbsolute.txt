@@ -1,0 +1,15 @@
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\bin\Debug\net10.0\AttendanceChapter8.exe
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\bin\Debug\net10.0\AttendanceChapter8.deps.json
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\bin\Debug\net10.0\AttendanceChapter8.runtimeconfig.json
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\bin\Debug\net10.0\AttendanceChapter8.dll
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\bin\Debug\net10.0\AttendanceChapter8.pdb
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\obj\Debug\net10.0\AttendanceChapter8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\obj\Debug\net10.0\AttendanceChapter8.AssemblyInfoInputs.cache
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\obj\Debug\net10.0\AttendanceChapter8.AssemblyInfo.cs
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\obj\Debug\net10.0\AttendanceChapter8.csproj.CoreCompileInputs.cache
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\obj\Debug\net10.0\AttendanceChapter8.sourcelink.json
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\obj\Debug\net10.0\AttendanceChapter8.dll
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\obj\Debug\net10.0\refint\AttendanceChapter8.dll
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\obj\Debug\net10.0\AttendanceChapter8.pdb
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\obj\Debug\net10.0\AttendanceChapter8.genruntimeconfig.cache
+C:\Users\dmyers11\Downloads\cse8_allfiles\BookApps\ch02\InvoiceTotal\AttendanceChapter8\obj\Debug\net10.0\ref\AttendanceChapter8.dll
